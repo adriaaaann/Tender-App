@@ -106,3 +106,13 @@ struct SignInPage: View {
         }
     }
 }
+
+#if DEBUG
+struct SignInPage_Previews: PreviewProvider {
+    static var previews: some View {
+        SignInPage(isAuthenticated: .constant(false), showBiometricPrompt: .constant(false))
+            .environmentObject(CoreDataStack())
+            .environmentObject(AuthService())
+    }
+}
+#endif

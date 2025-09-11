@@ -15,3 +15,11 @@ struct DashboardPlaceholderView: View {
         .dynamicTypeSize(.medium ... .accessibility2)
     }
 }
+
+#if DEBUG
+struct DashboardPlaceholderView_Previews: PreviewProvider {
+    static var previews: some View {
+        DashboardPlaceholderView()
+    }
+}
+#endif

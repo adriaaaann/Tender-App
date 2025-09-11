@@ -134,3 +134,13 @@ struct BiometricEnableSheet: View {
         .frame(maxWidth: 400)
     }
 }
+
+#if DEBUG
+struct SignUpPage_Previews: PreviewProvider {
+    static var previews: some View {
+        SignUpPage(isAuthenticated: .constant(false), showBiometricPromptParent: .constant(false))
+            .environmentObject(CoreDataStack())
+            .environmentObject(AuthService())
+    }
+}
+#endif

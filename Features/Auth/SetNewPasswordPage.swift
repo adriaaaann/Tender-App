@@ -63,3 +63,12 @@ struct SetNewPasswordPage: View {
         }
     }
 }
+
+#if DEBUG
+struct SetNewPasswordPage_Previews: PreviewProvider {
+    static var previews: some View {
+        SetNewPasswordPage(email: "preview@example.com")
+            .environmentObject(AuthService())
+    }
+}
+#endif

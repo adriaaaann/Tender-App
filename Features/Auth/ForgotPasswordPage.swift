@@ -65,3 +65,12 @@ struct ForgotPasswordPage: View {
         }
     }
 }
+
+#if DEBUG
+struct ForgotPasswordPage_Previews: PreviewProvider {
+    static var previews: some View {
+        ForgotPasswordPage()
+            .environmentObject(AuthService())
+    }
+}
+#endif
